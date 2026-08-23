@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 17 </title>
+</head>
+<body>
+    <script>
+        var city1 = "Alex";
+        var city2 = city1;
+        city2 = "Giza";
+        console.log(city1, city2);
+        // String is a Primitive data type .changing city2 does not affect city1. 
+
+        var car1 = { brand: "Toyota" };
+        var car2 = car1;
+        car2.brand = "Honda";
+        console.log(car1, car2);
+        //Object is a Non-Primitive data type . so changing car2 affects car1 .
+
+        // var car1 = { brand: "Toyota" };
+        //     var car2 = Object.assign({}, car1);
+        //     car2.brand = "Honda";
+        //     console.log(car1, car2);
+
+    </script>
+</body>
+</html>
