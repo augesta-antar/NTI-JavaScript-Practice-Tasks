@@ -1,1 +1,1 @@
-# NTI-Day-1-JavaScript-Practice-Tasks
+# NTI-JavaScript-Practice-Tasks
