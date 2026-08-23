@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 19</title>
+</head>
+<body>
+    <div id = "result"></div>
+    <script>
+        var name = prompt("What's the client's name?");
+        var price = prompt("What's the price?");
+        var payment = confirm("Has the payment been made?");
+
+         let message = `Client: ${name}, Price: ${price}, Payment: ${payment}`;
+         
+
+         console.log(message);
+         alert(message);
+
+         document.getElementById("result").innerText = message;
+
+    </script>
+</body>
+</html>
