@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NTI Mini Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+    <div class="max-w-6xl mx-auto p-6">
+
+        <h1 class="text-3xl font-bold text-center mb-8">
+            NTI Mini Store
+        </h1>
+
+        <div class="bg-white p-6 rounded-xl shadow mb-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+<input id="productName" type="text" placeholder="Product name"
+ class="border border-gray-300 rounded-lg px-4 py-2">
+
+    <input
+        id="productCategory"
+        type="text"
+        placeholder="Category"
+        class="border border-gray-300 rounded-lg px-4 py-2">
+
+        <input
+            id="productPrice"
+            type="number"
+            placeholder="Price"
+            class="border border-gray-300 rounded-lg px-4 py-2">
+
+        <input
+            id="productQuantity"
+            type="number"
+            placeholder="Quantity"
+            class="border border-gray-300 rounded-lg px-4 py-2">
+
+        </div>
+
+        <div class="flex justify-center gap-4 mt-6">
+
+            <button
+                id="addBtn"
+                class="bg-blue-600 text-white px-8 py-2 rounded-lg hover:bg-blue-700">
+                Add
+            </button>
+
+            <button
+                id="updateBtn"
+                class="bg-green-600 text-white px-8 py-2 rounded-lg hover:bg-green-700" >
+                Update
+                </button>
+            </div>
+
+            <p
+                id="message"
+                class="text-center mt-4 font-medium"
+            ></p>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow mb-6">
+
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Search"
+                class="w-full border border-gray-300 rounded-lg px-4 py-2">
+        </div>
+
+
+        <div class="bg-white rounded-xl shadow overflow-x-auto">
+
+            <table class="w-full">
+                <thead class="bg-gray-200">
+                    <tr>
+                        <th class="px-4 py-3">ID</th>
+                        <th class="px-4 py-3">Name </th>
+                        <th class="px-4 py-3">Price</th>
+                        <th class="px-4 py-3">Category</th>
+                        <th class="px-4 py-3">Quantity</th>
+                        <th class="px-4 py-3">Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="productsTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
