@@ -1,0 +1,12 @@
+{
+  "name": "augesta-math",
+  "version": "1.0.0",
+  "description": "A simple math module for basic calculations",
+  "license": "ISC",
+  "author": "Augesta",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
