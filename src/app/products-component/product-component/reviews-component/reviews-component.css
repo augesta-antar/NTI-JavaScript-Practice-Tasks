@@ -1,0 +1,33 @@
+.reviews span {
+  font-size: 12px;
+
+  color: #f59e0b;
+
+  font-weight: bold;
+}
+
+.reviews h3 {
+  margin: 8px 0;
+
+  color: #111827;
+}
+
+.reviews > p {
+  color: #6b7280;
+}
+
+.review {
+  margin-top: 15px;
+
+  padding: 15px;
+
+  background-color: #fffbeb;
+
+  border-radius: 8px;
+}
+
+.review p {
+  margin-bottom: 0;
+
+  color: #6b7280;
+}

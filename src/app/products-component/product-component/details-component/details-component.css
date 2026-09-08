@@ -1,0 +1,19 @@
+.details span {
+  font-size: 12px;
+
+  color: #16a34a;
+
+  font-weight: bold;
+}
+
+.details h3 {
+  margin: 8px 0;
+
+  color: #111827;
+}
+
+.details p {
+  color: #6b7280;
+
+  line-height: 1.6;
+}

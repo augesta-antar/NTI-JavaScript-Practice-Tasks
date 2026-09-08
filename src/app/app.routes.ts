@@ -1,12 +1,22 @@
-import { Routes } from '@angular/router';
-import { HomeComponent } from './homeComponent/home.component'
-import { AboutComponent } from './about/about.component'
-import { ContactComponent } from './contact/contact.component'
+import {Routes } from '@angular/router';
+
+export const routes: Routes  = [
+
+  // Default
+  {
+    path: '',
+    redirectTo: 'home',
+    pathMatch: 'full'
+  },
+  //Home
+  { path:'home', loadComponent: () => import('./home-component/home-component')
+    .then(m => m.HomeComponent)
+    },
+
+    //Products
+    { path:'products', loadChildren: () => import('./products-component/products.routes')
+      .then(m => m.PRODUCTS_ROUTES) ,
+      },
 
 
-export const routes: Routes = [
-  {path: 'home', component: HomeComponent},
-  {path: 'about', component: AboutComponent},
-  {path: 'contact', component: ContactComponent},
-  {path: '', redirectTo: 'home', pathMatch: 'full'}
 ];
